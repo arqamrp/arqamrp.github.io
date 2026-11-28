@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - survey.pdf
+    - "mononote/**"
 
 website:
   title: "Arqam Rizwan Patel"
@@ -10,15 +11,11 @@ website:
   navbar:
     pinned: true
     left:
-      
-      - text: "Projects" 
-        file: projects.qmd
-
       - text: "Blog"
         file: blog/index.qmd
 
       - text: "Notes"
-        href: "https://arqamrp.github.io/mononote" 
+        href: "/mononote/"
     right:
       - text: "CV"
         file: cv.pdf
