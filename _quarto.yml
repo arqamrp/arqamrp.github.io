@@ -1,8 +1,10 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "!blog/"
   resources:
     - survey.pdf
-    - "mononote/**"
 
 website:
   title: "Arqam Rizwan Patel"
@@ -10,12 +12,6 @@ website:
   description: "Graduate student in statistics, UBC"
   navbar:
     pinned: true
-    left:
-      - text: "Blog"
-        file: blog/index.qmd
-
-      - text: "Notes"
-        href: "/mononote/"
     right:
       - text: "CV"
         file: cv.pdf
